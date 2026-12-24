@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AirSandboxBuildReloadHold">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b6155651-431b-4036-b409-64d7d3cc21f7" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vision-transformer.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vt.ipynb" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000784669421783" />
+      <entry key="MS500" value="1.2561798782340645" />
+      <entry key="S2" value="2.6431668963306296" />
+      <entry key="S5" value="4.93817903368819" />
+      <entry key="S10" value="6.819807545585181" />
+      <entry key="S30" value="8.759098971546283" />
+      <entry key="S60" value="9.984482482989792" />
+      <entry key="M2" value="16.09362279098196" />
+      <entry key="M5" value="48.08803520004179" />
+      <entry key="M10" value="92.26632455225116" />
+      <entry key="M15" value="119.32659908116675" />
+      <entry key="M30" value="157.48179032727182" />
+      <entry key="H1" value="182.27414960398596" />
+      <entry key="H2" value="196.4576100118303" />
+      <entry key="H4" value="204.05035301198714" />
+      <entry key="D1" value="210.64950779444655" />
+      <entry key="W1" value="211.80643655133412" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9727312686718036" />
+      <entry key="MS500" value="1.24923326622465" />
+      <entry key="S2" value="2.6394660558704643" />
+      <entry key="S5" value="4.935383048340497" />
+      <entry key="S10" value="6.817871906786427" />
+      <entry key="S30" value="8.758269808373118" />
+      <entry key="S60" value="9.984017762446163" />
+      <entry key="M2" value="16.093265496295285" />
+      <entry key="M5" value="48.08729625677569" />
+      <entry key="M10" value="92.26518825345086" />
+      <entry key="M15" value="119.32544484037" />
+      <entry key="M30" value="157.4808968284993" />
+      <entry key="H1" value="182.2735910325558" />
+      <entry key="H2" value="196.45729739989991" />
+      <entry key="H4" value="204.05018760348872" />
+      <entry key="D1" value="210.64947889147828" />
+      <entry key="W1" value="211.80643238868944" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NtCox4A9r8L0bhFsBKtffCrgw4" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-a73a50669f77-05d4fc6e3bdb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.9005.85" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b6155651-431b-4036-b409-64d7d3cc21f7" name="Changes" comment="" />
+      <created>1798057154423</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798057154423</updated>
+      <workItem from="1798057155452" duration="5830000" />
+      <workItem from="1798070980376" duration="4487000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
